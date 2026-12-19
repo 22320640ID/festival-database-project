@@ -33,10 +33,10 @@ This work was done by the following students of Cyprus International University:
 
 | Member | Name | Student ID | Part |
 |---|---|---|---|
-| 1 | Zhanelya Aubakirova | 22408348 | Database Design & ER Diagram |
+| 1 | Joud Mohmoud | 22417211 | Database Design & ER Diagram |
 | 2 | Tayea Ba Wazir | 22320883 | SQL Table Creation (DDL) |
 | 3 | Muqaddis Atau Kolawole | 22201628 | Data Population (DML) |
-| 4 | Joud Mohmoud | 22417211 | SQL Queries |
+| 4 | Zhanelya Aubakirova | 22408348 | SQL Queries |
 | 5 | Mohammad Alabdullah Ljfae | 22320640 | GitHub, Documentation & Final Report |
 
 All names, emails and companies in the sample data are made up.
